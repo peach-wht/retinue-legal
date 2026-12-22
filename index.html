@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Retinue — 你的梳妆台护肤随侍</title>
+  <style>
+    :root { --bg: #fcf9fc; --card: #ffffff; --ink: #241b35; --muted: #65597a; --brand: #765cad; --deep: #513789; --line: #ece4f7; }
+    * { box-sizing: border-box; }
+    body { margin: 0; font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", "PingFang SC", sans-serif; background: linear-gradient(160deg, #fef9fc 0%, #f5eefb 55%, #ebe0f8 100%); color: var(--ink); min-height: 100vh; padding: 36px 20px; }
+    main { max-width: 680px; margin: 0 auto; background: var(--card); border: 1px solid var(--line); border-radius: 26px; padding: 32px 28px; box-shadow: 0 18px 42px rgba(81, 55, 137, 0.08); }
+    .brand { display: flex; align-items: center; gap: 14px; margin-bottom: 18px; }
+    .badge { width: 58px; height: 58px; border-radius: 15px; overflow: hidden; flex-shrink: 0; box-shadow: 0 6px 16px rgba(118, 92, 173, 0.18); }
+    h1 { margin: 0; font-size: 26px; letter-spacing: -0.02em; }
+    .sub { margin: 3px 0 0; color: var(--muted); font-size: 14px; }
+    p { line-height: 1.72; color: #3a304d; font-size: 15px; }
+    .links { display: grid; grid-template-columns: repeat(auto-fit, minmax(180px, 1fr)); gap: 12px; margin: 24px 0; }
+    .card-link { display: block; text-decoration: none; color: var(--ink); padding: 16px; border-radius: 16px; background: #faf6fe; border: 1px solid var(--line); transition: transform .15s ease, border-color .15s ease; }
+    .card-link:hover { transform: translateY(-2px); border-color: var(--brand); }
+    .card-link strong { display: block; font-size: 15px; color: var(--deep); margin-bottom: 4px; }
+    .card-link span { font-size: 12.5px; color: var(--muted); }
+    footer { margin-top: 24px; padding-top: 16px; border-top: 1px solid var(--line); font-size: 12.5px; color: var(--muted); }
+    a { color: var(--deep); }
+  </style>
+</head>
+<body>
+  <main>
+    <div class="brand">
+      <div class="badge" aria-hidden="true">
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" width="58" height="58">
+          <defs>
+            <linearGradient id="bg" x1="12%" y1="4%" x2="88%" y2="96%"><stop offset="0%" stop-color="#FEF9FC"/><stop offset="56%" stop-color="#F6EFFB"/><stop offset="100%" stop-color="#E9DDF8"/></linearGradient>
+            <linearGradient id="drop" x1="20%" y1="6%" x2="82%" y2="94%"><stop offset="0%" stop-color="#A889E0"/><stop offset="48%" stop-color="#765CAD"/><stop offset="100%" stop-color="#513789"/></linearGradient>
+          </defs>
+          <rect width="1024" height="1024" fill="url(#bg)"/>
+          <path fill="url(#drop)" fill-rule="evenodd" d="M 523.72 173.49 C 562.27 235.12 766.00 426.32 766.00 578.00 A 254 254 0 0 1 701.29 747.46 C 697.89 751.25 692.81 752.40 688.81 749.30 L 664.60 723.54 L 622.66 643.54 C 668.42 622.18 696.00 578.48 696.00 526.00 C 696.00 448.62 638.08 396.00 554.00 396.00 L 420.00 396.00 C 406.75 396.00 396.00 406.75 396.00 420.00 L 396.00 726.00 C 396.00 739.25 406.75 750.00 420.00 750.00 L 456.00 750.00 C 469.25 750.00 480.00 739.25 480.00 726.00 L 480.00 656.00 L 537.56 656.00 L 605.33 785.27 C 607.98 790.26 606.84 795.46 601.47 797.54 A 254 254 0 0 1 258.00 578.00 C 258.00 426.32 461.73 235.12 500.28 173.49 A 14 14 0 0 1 523.72 173.49 Z M 480.00 486.00 A 12 12 0 0 1 492.00 474.00 L 548.00 474.00 C 587.76 474.00 612.00 494.68 612.00 527.00 C 612.00 559.32 587.76 580.00 548.00 580.00 L 492.00 580.00 A 12 12 0 0 1 480.00 568.00 Z"/>
+        </svg>
+      </div>
+      <div>
+        <h1>Retinue</h1>
+        <p class="sub">你的梳妆台护肤随侍 · Your Vanity &amp; Skincare Retinue</p>
+      </div>
+    </div>
+
+    <p>
+      Retinue 是一款以隐私优先的 iOS 护肤循环排班与梳妆台管理应用：支持早 C 晚 A / 刷酸修护四夜循环、离线成分冲突与过敏源排雷、镜前语音手势跟练与灵动岛倒计时。
+    </p>
+    <p>
+      Retinue is a privacy-first iOS skin-cycling planner and vanity companion featuring on-device Vision OCR ingredient checks, Live Activity timers, and optional personal iCloud sync.
+    </p>
+
+    <div class="links">
+      <a class="card-link" href="./privacy.html">
+        <strong>隐私政策 / Privacy Policy</strong>
+        <span>离线存储、本机 OCR、零追踪说明</span>
+      </a>
+      <a class="card-link" href="./terms.html">
+        <strong>使用条款 / Terms &amp; EULA</strong>
+        <span>非医疗声明与自动续费订阅条款</span>
+      </a>
+      <a class="card-link" href="./support.html">
+        <strong>技术支持 / Support &amp; FAQ</strong>
+        <span>常见问题、恢复购买与邮件支持</span>
+      </a>
+    </div>
+
+    <footer>
+      技术支持邮箱 / Contact: <a href="mailto:1311240778@qq.com">1311240778@qq.com</a> · © 2026 Retinue
+    </footer>
+  </main>
+</body>
+</html>
